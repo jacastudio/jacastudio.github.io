@@ -1,0 +1,76 @@
+{
+  "games": [
+    {
+      "id": "binario",
+      "name": "Binario",
+      "tagline": "Puzzle de 0 y 1",
+      "android": "com.jacastudio.binario",
+      "icon": "https://jacastudio.github.io/binario/icon.png",
+      "published": false
+    },
+    {
+      "id": "nonograma",
+      "name": "Nonograma",
+      "tagline": "Pinta casillas y descubre un dibujo",
+      "android": "com.jacastudio.nonograma",
+      "icon": "https://jacastudio.github.io/nonograma/icon.png",
+      "published": false
+    },
+    {
+      "id": "kakuro",
+      "name": "Kakuro",
+      "tagline": "Crucigrama de números",
+      "android": "com.jacastudio.kakuro",
+      "icon": "https://jacastudio.github.io/kakuro/icon.png",
+      "published": false
+    },
+    {
+      "id": "tiendas",
+      "name": "Tiendas y árboles",
+      "tagline": "Lógica de acampada",
+      "android": "com.jacastudio.tiendas",
+      "icon": "https://jacastudio.github.io/tiendas/icon.png",
+      "published": false
+    },
+    {
+      "id": "batallanaval",
+      "name": "Batalla naval",
+      "tagline": "Encuentra la flota escondida",
+      "android": "com.jacastudio.batallanaval",
+      "icon": "https://jacastudio.github.io/batallanaval/icon.png",
+      "published": false
+    },
+    {
+      "id": "puentes",
+      "name": "Puentes",
+      "tagline": "Une todas las islas",
+      "android": "com.jacastudio.puentes",
+      "icon": "https://jacastudio.github.io/puentes/icon.png",
+      "published": false
+    },
+    {
+      "id": "rascacielos",
+      "name": "Rascacielos",
+      "tagline": "¿Cuántos edificios ves?",
+      "android": "com.jacastudio.rascacielos",
+      "icon": "https://jacastudio.github.io/rascacielos/icon.png",
+      "published": false
+    },
+    {
+      "id": "uneypinta",
+      "name": "Une y pinta",
+      "tagline": "Une números, descubre dibujos",
+      "android": "com.jacastudio.uneypinta",
+      "icon": "https://jacastudio.github.io/uneypinta/icon.png",
+      "published": false
+    },
+    {
+      "id": "casocerrado",
+      "name": "Caso cerrado",
+      "tagline": "¿Quién estaba con la víctima?",
+      "android": "com.jacastudio.casocerrado",
+      "icon": "https://jacastudio.github.io/casocerrado/icon.png",
+      "published": false
+    }
+  ]
+}
