@@ -6,6 +6,8 @@
       "tagline": "Puzzle de 0 y 1",
       "android": "com.jacastudio.binario",
       "icon": "https://jacastudio.github.io/binario/icon.png",
+      "name_en": "Binary Puzzle",
+      "tagline_en": "Fill the grid with 0s and 1s",
       "published": false
     },
     {
@@ -28,8 +30,10 @@
       "id": "tiendas",
       "name": "Tiendas y árboles",
       "tagline": "Lógica de acampada",
-      "android": "com.jacastudio.tiendas",
+      "android": "com.jacastudio.tiendasyarboles",
       "icon": "https://jacastudio.github.io/tiendas/icon.png",
+      "name_en": "Campsite Puzzle",
+      "tagline_en": "Find a spot for every tent",
       "published": false
     },
     {
@@ -38,6 +42,8 @@
       "tagline": "Encuentra la flota escondida",
       "android": "com.jacastudio.batallanaval",
       "icon": "https://jacastudio.github.io/batallanaval/icon.png",
+      "name_en": "Fleet Puzzle",
+      "tagline_en": "Find the hidden fleet",
       "published": false
     },
     {

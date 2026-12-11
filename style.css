@@ -39,7 +39,7 @@
 }
 
 .t-binario {
-  --g1: #5a46d2; --g2: #2a2380; --g-soft: #ffe0e8; --g-ink: #4a3fc4; --g-accent: #ffd9e3;
+  --g1: #8e6fd8; --g2: #5b43a8; --g-soft: #ece4fb; --g-ink: #5b43a8; --g-accent: #fdeccb;
 }
 .t-nonograma {
   --g1: #27a89c; --g2: #0b6b63; --g-soft: #d8f3ef; --g-ink: #0b7a70; --g-accent: #c9f2ea;
@@ -48,10 +48,10 @@
   --g1: #f07a4a; --g2: #b3421d; --g-soft: #ffe4d8; --g-ink: #b8461f; --g-accent: #ffd6c4;
 }
 .t-tiendas {
-  --g1: #4caf6e; --g2: #186e40; --g-soft: #dcf2e2; --g-ink: #1f7a47; --g-accent: #cdeed7;
+  --g1: #5db062; --g2: #2c6b3a; --g-soft: #dff2dd; --g-ink: #2c7440; --g-accent: #fdeccb;
 }
 .t-batallanaval {
-  --g1: #4a96e2; --g2: #16488c; --g-soft: #dcebfa; --g-ink: #1f5fa8; --g-accent: #cfe3f8;
+  --g1: #3d6fcc; --g2: #22438c; --g-soft: #dfe8fa; --g-ink: #2b52a3; --g-accent: #fdeccb;
 }
 .t-puentes {
   --g1: #48bed6; --g2: #126e96; --g-soft: #d9f1f6; --g-ink: #13708f; --g-accent: #cdeef4;
@@ -66,7 +66,7 @@
   --g1: #d0644f; --g2: #7a2a22; --g-soft: #f8e2dc; --g-ink: #a33b2e; --g-accent: #f3d4cc;
 }
 @media (prefers-color-scheme: dark) {
-  .t-binario { --g-soft: #3a2340; --g-ink: #c1b8ff; }
+  .t-binario { --g-soft: #2e2547; --g-ink: #c9b8f7; }
   .t-nonograma { --g-soft: #123a37; --g-ink: #6fd8cb; }
   .t-kakuro { --g-soft: #3d2218; --g-ink: #ffab86; }
   .t-tiendas { --g-soft: #173a25; --g-ink: #7fd89c; }
@@ -185,8 +185,8 @@ p { margin: 0; }
   animation: float 7s ease-in-out infinite;
   animation-delay: var(--d, 0s);
 }
-.tiles .zero { background: #e2e0ff; color: #2a2a8c; }
-.tiles .one { background: #ffd9e3; color: #7a2850; }
+.tiles .zero { background: #f4b740; color: #24352c; }
+.tiles .one { background: #3b3673; color: #fffaf0; }
 .tiles .paint { background: #f6fbfa; }
 .tiles .paint::before { content: ""; width: 56%; height: 56%; border-radius: 18%; background: #0b6b63; }
 .tiles .cross { background: rgb(255 255 255 / 0.16); color: rgb(255 255 255 / 0.85); backdrop-filter: blur(4px); }
@@ -197,7 +197,7 @@ p { margin: 0; }
 .tiles .tent { background: #dcf2e2; }
 .tiles .tent::before { content: ""; width: 62%; height: 54%; background: #e8692f; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
 .tiles .boat { background: #fbfaf8; }
-.tiles .boat::before { content: ""; width: 74%; height: 34%; border-radius: 999px; background: #1f5fa8; }
+.tiles .boat::before { content: ""; width: 74%; height: 34%; border-radius: 999px; background: #ee6a3f; }
 .tiles .wave { background: #dcebfa; }
 .tiles .wave::before { content: "≈"; font: 700 calc(var(--s, 84px) * 0.5) / 1 system-ui, sans-serif; color: #4a86c5; }
 .tiles .isle { background: #f7e6c4; color: #3d2a12; border-radius: 50%; border: 4px solid #b98b4e; }
@@ -269,7 +269,7 @@ section.block.alt { background: var(--bg-alt); }
     linear-gradient(150deg, var(--g1), var(--g2));
 }
 .game-card .cover img {
-  position: absolute; left: 24px; bottom: -22px;
+  position: absolute; left: 24px; bottom: 22px;
   width: 104px; height: 104px; border-radius: 24px;
   box-shadow: 0 14px 28px -10px rgb(0 0 0 / 0.55), 0 0 0 1px rgb(255 255 255 / 0.2);
   transition: transform 0.25s ease;
@@ -281,7 +281,7 @@ section.block.alt { background: var(--bg-alt); }
 }
 .deco i { width: 18px; height: 18px; border-radius: 5px; background: rgb(255 255 255 / 0.22); }
 .deco i.on { background: #fff; }
-.game-card .body { padding: 36px 24px 24px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+.game-card .body { padding: 24px 24px 24px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
 .game-card h3 { font-size: 1.45rem; font-weight: 800; }
 .game-card .tag { color: var(--g-ink); font-weight: 700; font-size: 0.95rem; margin-top: -4px; }
 .game-card .body > p { color: var(--muted); }
