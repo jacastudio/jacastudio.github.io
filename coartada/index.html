@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coartada · JaCaStudio</title>
+<meta name="description" content="Coartada: averigua quién lo hizo, con qué y dónde cruzando pistas en una tabla de deducción. Casos infinitos con humor, tres casos al día y pistas que explican.">
+<meta name="theme-color" content="#b23a3a">
+<link rel="icon" href="../favicon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="t-coartada">
+
+<nav class="nav" aria-label="Principal">
+  <div class="wrap">
+    <a class="brand" href="../index.html">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="13" height="13" rx="4" fill="#fff"/><rect x="17" y="2" width="13" height="13" rx="4" fill="#ffb300"/><rect x="2" y="17" width="13" height="13" rx="4" fill="#fff" fill-opacity=".35"/><rect x="17" y="17" width="13" height="13" rx="4" fill="#fff"/></svg>
+      JaCaStudio
+    </a>
+    <ul>
+      <li><a href="../index.html#juegos">Juegos</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero game">
+  <div class="tiles" aria-hidden="true">
+    <span class="num" style="--s:90px; left:5%; top:20%; --r:-10deg">?</span>
+    <span class="inkcell" style="--s:66px; left:15%; top:66%; --r:8deg; --d:-3s"></span>
+    <span class="inkcell" style="--s:100px; left:81%; top:14%; --r:10deg; --d:-2s"></span>
+    <span class="num" style="--s:68px; left:77%; top:64%; --r:-8deg; --d:-5s">!</span>
+  </div>
+  <div class="wrap">
+    <img class="app-icon" src="icon.png" alt="Icono de Coartada" width="120" height="120">
+    <h1>Coartada</h1>
+    <p class="lead">Ha habido un crimen y todos tienen coartada. Cruza las pistas en la tabla de deducción y descubre quién lo hizo, con qué y dónde.</p>
+    <div class="hero-actions">
+      <!-- Cuando esté publicada, sustituir por:
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.jacastudio.deduccion">Descargar en Google Play</a>
+      -->
+      <span class="btn" aria-disabled="true">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3.6v16.8c0 .8.9 1.3 1.6.9l14-8.4c.7-.4.7-1.4 0-1.8l-14-8.4C5.9 2.3 5 2.8 5 3.6z"/></svg>
+        Próximamente en Google Play
+      </span>
+      <a class="btn ghost" href="#como-se-juega">Cómo se juega</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="block" id="como-se-juega">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Cómo se juega</span>
+        <h2>Quién, con qué y dónde</h2>
+        <p>Deducción pura: todas las pistas son ciertas y solo hay una solución.</p>
+      </div>
+      <ol class="rules">
+        <li>Cada sospechoso tenía <strong>un arma y estaba en un lugar</strong>, y nadie comparte ninguna de las dos cosas.</li>
+        <li>Lee las <strong>pistas</strong> y márcalas en la tabla: una X si dos cosas no van juntas y un visto si sí.</li>
+        <li>La última pista dice dónde apareció el cuerpo: <strong>quien estaba allí es el culpable</strong>. Acúsalo.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Capturas: se añaden tras el rediseño V3 (shots/01…05.webp). -->
+
+
+  <section class="block">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Qué incluye</span>
+        <h2>Un caso nuevo cada vez</h2>
+      </div>
+      <div class="features four">
+        <div class="feature">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 6 6"/></svg></div>
+          <h3>Casos con humor</h3>
+          <p>Fiestas del pueblo, una mansión, un crucero y una oficina, cada uno con sus sospechosos, sus armas y sus lugares.</p>
+        </div>
+        <div class="feature">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.2 8.5c2.3 0 4 1.6 4 3.5s-1.7 3.5-4 3.5c-3.6 0-8.8-7-12.4-7-2.3 0-4 1.6-4 3.5s1.7 3.5 4 3.5c3.6 0 8.8-7 12.4-7z"/></svg></div>
+          <h3>Casos infinitos</h3>
+          <p>Tablas de 3×3 y 4×4, con móvil en los difíciles, generadas al momento y siempre con solución única.</p>
+        </div>
+        <div class="feature">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16.5" rx="3"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/><path d="m9 15 2 2 4-4"/></svg></div>
+          <h3>Tres casos del día</h3>
+          <p>Fácil, media y difícil: los mismos para todos.</p>
+        </div>
+        <div class="feature">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.4 1 1.1 1 1.8V16h5v-.3c0-.7.4-1.4 1-1.8A6 6 0 0 0 12 3z"/></svg></div>
+          <h3>Pistas que explican</h3>
+          <p>Te dicen qué casilla marcar y el razonamiento detrás.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" style="padding-top:0">
+    <div class="wrap">
+      <div class="note">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <div>
+          <h3>Tu privacidad</h3>
+          <p>Sin cuentas: tus partidas se quedan en tu móvil. Lee la <a href="privacidad.html">política de privacidad de Coartada</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="contacto">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="../index.html">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="13" height="13" rx="4" fill="#fff"/><rect x="17" y="2" width="13" height="13" rx="4" fill="#ffb300"/><rect x="2" y="17" width="13" height="13" rx="4" fill="#fff" fill-opacity=".35"/><rect x="17" y="17" width="13" height="13" rx="4" fill="#fff"/></svg>
+          JaCaStudio
+        </a>
+        <p>Juegos de lógica y pasatiempos para el móvil, hechos con calma y mucho cariño.</p>
+        <p style="margin-top:10px">¿Ideas, dudas o un fallo? <a href="mailto:jaca.game.studio@gmail.com">jaca.game.studio@gmail.com</a></p>
+      </div>
+      <div>
+        <h4>Juegos</h4>
+        <ul>
+          <li><a href="../binario/index.html">Binario</a></li>
+          <li><a href="../nonograma/index.html">Nonograma</a></li>
+          <li><a href="../kakuro/index.html">Kakuro</a></li>
+          <li><a href="../tiendas/index.html">Tiendas y árboles</a></li>
+          <li><a href="../batallanaval/index.html">Batalla naval</a></li>
+          <li><a href="../puentes/index.html">Puentes</a></li>
+          <li><a href="../rascacielos/index.html">Rascacielos</a></li>
+          <li><a href="../uneypinta/index.html">Une y pinta</a></li>
+          <li><a href="../casocerrado/index.html">Caso cerrado</a></li>
+          <li><a href="../coartada/index.html">Coartada</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Privacidad</h4>
+        <ul>
+          <li><a href="../binario/privacidad.html">Binario</a></li>
+          <li><a href="../nonograma/privacidad.html">Nonograma</a></li>
+          <li><a href="../kakuro/privacidad.html">Kakuro</a></li>
+          <li><a href="../tiendas/privacidad.html">Tiendas y árboles</a></li>
+          <li><a href="../batallanaval/privacidad.html">Batalla naval</a></li>
+          <li><a href="../puentes/privacidad.html">Puentes</a></li>
+          <li><a href="../rascacielos/privacidad.html">Rascacielos</a></li>
+          <li><a href="../uneypinta/privacidad.html">Une y pinta</a></li>
+          <li><a href="../casocerrado/privacidad.html">Caso cerrado</a></li>
+          <li><a href="../coartada/privacidad.html">Coartada</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="legal">© 2026 JaCaStudio</p>
+  </div>
+</footer>
+
+</body>
+</html>

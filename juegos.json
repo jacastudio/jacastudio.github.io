@@ -77,6 +77,16 @@
       "android": "com.jacastudio.casocerrado",
       "icon": "https://jacastudio.github.io/casocerrado/icon.png",
       "published": false
+    },
+    {
+      "id": "coartada",
+      "name": "Coartada",
+      "tagline": "¿Quién, con qué y dónde?",
+      "android": "com.jacastudio.deduccion",
+      "icon": "https://jacastudio.github.io/coartada/icon.png",
+      "name_en": "Alibi",
+      "tagline_en": "Who did it, with what and where?",
+      "published": false
     }
   ]
 }
