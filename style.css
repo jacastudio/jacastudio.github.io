@@ -302,6 +302,7 @@ section.block.alt { background: var(--bg-alt); }
   font-size: 0.82rem; font-weight: 600; color: var(--muted);
 }
 .status::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--amber); }
+.status.live::before { background: #2fa36b; }
 
 /* ---------- Valores (portada) / características (juegos) ---------- */
 .features { display: grid; gap: 20px; }

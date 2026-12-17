@@ -8,7 +8,7 @@
       "icon": "https://jacastudio.github.io/binario/icon.png",
       "name_en": "Binary Puzzle",
       "tagline_en": "Fill the grid with 0s and 1s",
-      "published": false
+      "published": true
     },
     {
       "id": "nonograma",
