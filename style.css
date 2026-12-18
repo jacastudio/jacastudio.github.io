@@ -68,6 +68,9 @@
 .t-coartada {
   --g1: #c85a5a; --g2: #6e1f2a; --g-soft: #f6dfe0; --g-ink: #b23a3a; --g-accent: #f1cfd1;
 }
+.t-textoroto {
+  --g1: #c99a6b; --g2: #6b4426; --g-soft: #f6eadb; --g-ink: #8a5a34; --g-accent: #efdcc4;
+}
 @media (prefers-color-scheme: dark) {
   .t-binario { --g-soft: #2e2547; --g-ink: #c9b8f7; }
   .t-nonograma { --g-soft: #123a37; --g-ink: #6fd8cb; }
@@ -79,6 +82,7 @@
   .t-uneypinta { --g-soft: #3d1a2b; --g-ink: #f2a3c4; }
   .t-casocerrado { --g-soft: #3d1f1a; --g-ink: #f2a596; }
   .t-coartada { --g-soft: #3d1a1e; --g-ink: #ff8f8a; }
+  .t-textoroto { --g-soft: #3a2a1c; --g-ink: #e5b98a; }
 }
 
 /* ---------- Base ---------- */

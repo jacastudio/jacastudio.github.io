@@ -87,6 +87,16 @@
       "name_en": "Alibi",
       "tagline_en": "Who did it, with what and where?",
       "published": false
+    },
+    {
+      "id": "textoroto",
+      "name": "Texto roto",
+      "tagline": "Recompón textos famosos",
+      "android": "com.jacastudio.textoroto",
+      "icon": "https://jacastudio.github.io/textoroto/icon.png",
+      "name_en": "Broken Text",
+      "tagline_en": "Piece famous texts back together",
+      "published": false
     }
   ]
 }
