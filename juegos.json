@@ -16,6 +16,8 @@
       "tagline": "Pinta casillas y descubre un dibujo",
       "android": "com.jacastudio.nonograma",
       "icon": "https://jacastudio.github.io/nonograma/icon.png",
+      "name_en": "Nonogram",
+      "tagline_en": "Fill in squares to reveal a picture",
       "published": false
     },
     {
