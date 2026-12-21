@@ -99,6 +99,36 @@
       "name_en": "Broken Text",
       "tagline_en": "Piece famous texts back together",
       "published": false
+    },
+    {
+      "id": "estrellas",
+      "name": "Batalla de estrellas",
+      "tagline": "Una estrella en cada región",
+      "android": "com.jacastudio.starbattle",
+      "icon": "https://jacastudio.github.io/estrellas/icon.png",
+      "name_en": "Star Battle",
+      "tagline_en": "One star in every region",
+      "published": false
+    },
+    {
+      "id": "sudoku",
+      "name": "Sudoku",
+      "tagline": "Letra clara y pistas que explican",
+      "android": "com.jacastudio.sudoku",
+      "icon": "https://jacastudio.github.io/sudoku/icon.png",
+      "name_en": "Sudoku",
+      "tagline_en": "Clear numbers and hints that explain",
+      "published": false
+    },
+    {
+      "id": "buscaminas",
+      "name": "Buscaminas",
+      "tagline": "Sin suerte: siempre con lógica",
+      "android": "com.jacastudio.buscaminas",
+      "icon": "https://jacastudio.github.io/buscaminas/icon.png",
+      "name_en": "Minesweeper",
+      "tagline_en": "No luck: always solved with logic",
+      "published": false
     }
   ]
 }

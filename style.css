@@ -71,6 +71,15 @@
 .t-textoroto {
   --g1: #c99a6b; --g2: #6b4426; --g-soft: #f6eadb; --g-ink: #8a5a34; --g-accent: #efdcc4;
 }
+.t-estrellas {
+  --g1: #5b6fc4; --g2: #2f3e63; --g-soft: #e3e7f8; --g-ink: #3e54a3; --g-accent: #ffefa0;
+}
+.t-sudoku {
+  --g1: #4a7cc9; --g2: #1f437d; --g-soft: #dde8f7; --g-ink: #2f5fa8; --g-accent: #fdeccb;
+}
+.t-buscaminas {
+  --g1: #6bb84f; --g2: #2f6b24; --g-soft: #e1f2d6; --g-ink: #3f7f2e; --g-accent: #f2dfb8;
+}
 @media (prefers-color-scheme: dark) {
   .t-binario { --g-soft: #2e2547; --g-ink: #c9b8f7; }
   .t-nonograma { --g-soft: #123a37; --g-ink: #6fd8cb; }
@@ -83,6 +92,9 @@
   .t-casocerrado { --g-soft: #3d1f1a; --g-ink: #f2a596; }
   .t-coartada { --g-soft: #3d1a1e; --g-ink: #ff8f8a; }
   .t-textoroto { --g-soft: #3a2a1c; --g-ink: #e5b98a; }
+  .t-estrellas { --g-soft: #1f2747; --g-ink: #aab8f2; }
+  .t-sudoku { --g-soft: #1b2a44; --g-ink: #8db6f5; }
+  .t-buscaminas { --g-soft: #1e3519; --g-ink: #8fd670; }
 }
 
 /* ---------- Base ---------- */
@@ -204,6 +216,14 @@ p { margin: 0; }
 .tiles .tree { background: #fbfaf8; }
 .tiles .tree::before { content: ""; width: 56%; height: 56%; border-radius: 50%; background: #2e8b57; box-shadow: 0 calc(var(--s, 84px) * 0.16) 0 calc(var(--s, 84px) * -0.2) #7b5536; }
 .tiles .tent { background: #dcf2e2; }
+.tiles .star { background: #fff7e0; }
+.tiles .star::before { content: ""; width: 64%; height: 64%; background: #ffc93c; clip-path: polygon(50% 0, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%); }
+.tiles .region { background: #ffd2a6; }
+.tiles .region.alt { background: #dccdf4; }
+.tiles .ink { background: #fffaf0; color: #2f5fa8; }
+.tiles .dirt { background: #f2dfb8; color: #2f6fd0; }
+.tiles .flagtile { background: #9bd36b; }
+.tiles .flagtile::before { content: ""; width: 46%; height: 46%; background: #e5473a; clip-path: polygon(0 0, 100% 45%, 0 90%); }
 .tiles .tent::before { content: ""; width: 62%; height: 54%; background: #e8692f; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
 .tiles .boat { background: #fbfaf8; }
 .tiles .boat::before { content: ""; width: 74%; height: 34%; border-radius: 999px; background: #ee6a3f; }
