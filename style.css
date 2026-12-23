@@ -414,12 +414,18 @@ section.block.alt { background: var(--bg-alt); }
 .site-footer a { color: rgb(255 255 255 / 0.9); text-decoration: none; }
 .site-footer a:hover { color: #fff; text-decoration: underline; }
 .footer-grid { display: grid; gap: 28px; }
-@media (min-width: 720px) { .footer-grid { grid-template-columns: 1.4fr 1fr 1fr; } }
+@media (min-width: 720px) { .footer-grid { grid-template-columns: 1fr 1.3fr 1.3fr; } }
 .site-footer .brand { color: #fff; margin-bottom: 10px; }
 .site-footer h4 {
   margin: 0 0 10px; color: #fff; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em;
 }
-.site-footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+/* Juegos y privacidad, en dos columnas (de arriba abajo), para que el pie
+   no crezca tanto con cada juego nuevo. */
+.site-footer ul {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-auto-flow: column; grid-template-rows: repeat(7, auto);
+  gap: 6px 18px;
+}
 .site-footer .legal {
   margin-top: 36px; padding-top: 20px; border-top: 1px solid rgb(255 255 255 / 0.12);
   font-size: 0.85rem; color: rgb(255 255 255 / 0.55);
